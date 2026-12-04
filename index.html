@@ -4,69 +4,101 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Solomon's personal website">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <title>?!</title>
+  <title>Solomon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div id="preamble">
-    <h1 class="title">Solomon</h1>
-    <h2 class="subtitle" style="margin-bottom: 35px;">
-      <a href="https://github.com/solomonNSI">GitHub</a>
-      &amp; <a href="https://x.com/Solomon_nsi">X</a>
-    </h2>
+  <div class="site">
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="brand-mark" href="/" aria-label="Home">S</a>
+        <h1 class="site-title site-title-mobile"><a href="/">Solomon</a></h1>
+        <nav class="nav" aria-label="Primary">
+          <a href="/" aria-current="page"><span class="nav-dot" aria-hidden="true"></span>About</a>
+          <a href="/blog/"><span class="nav-dot" aria-hidden="true"></span>Writing</a>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="main">
+      <h1 class="site-title site-title-desktop"><a href="/">Solomon</a></h1>
+
+      <div class="content">
+        <p>I'm a problem solver and builder.</p>
+        <p>
+          I'm a developer living in Paris. I'm currently the co-founder of
+          <a href="https://stablejack.xyz" target="_blank" rel="noopener noreferrer">StableJack</a>.
+          I have a M.Sc degree in Interdisciplinary Research and a B.Sc degree in Computer Science.
+        </p>
+        <p>
+          I care about building things that work, and about the philosophy and ethics behind how we build them.
+        </p>
+        <p>
+          I tend to stay calm under stress, think critically when it counts,
+          and bring a sense of design (and humor) into the work.
+        </p>
+
+        <section>
+          <h2>Some Projects</h2>
+          <ul>
+            <li><code>Halfbuilt</code>: Match unfinished projects with builders stuck at the same cliff</li>
+            <li><a href="https://stablejack.xyz"><code>Stable Jack Exchange</code></a>: AI-powered trading terminal for crypto and US equities</li>
+            <li><a href="https://app.stablejack.xyz"><code>Stable Jack v2</code></a>: Yield, volatility, and points trading marketplace for any assets</li>
+            <li><a href="https://v1.stablejack.xyz"><code>Stable Jack v1</code></a>: Yield vs volatility for AVAX holders</li>
+            <li><a href="https://github.com/Banker-Smith"><code>Banker Smith</code></a>: An RWA protocol</li>
+            <li><a href="https://supervideos-app.vercel.app/"><code>Supervideos</code></a>: Fully edited and narrated video just with a prompt</li>
+            <li><a href="https://github.com/solomonNSI/istanmeow"><code>ZkHub</code></a>: Waku + NFTs = Gated Community. Public good project</li>
+            <li><a href="https://www.aurapalette.app"><code>AuraPalette</code></a>: AI-powered solution enhancing designer decision-making</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Some Hackathon Awards</h2>
+          <ul>
+            <li><a href="https://luma.com/fg1lny5k"><code>Launch Day Hackathon, Paris</code></a>: Finalist with Halfbuilt</li>
+            <li>Huawei Tech Arena 2025: 2nd place for Supercharging Graphics Performance</li>
+            <li><a href="https://projects.atrium.academy/Fixed-Leverage-Yield-Hook-1565f0444abe815e94a0c40b997471b2"><code>Uniswap Hookathon, Dec 2024</code></a>: Fixed/Leverage Yield Distribution V4 Hook</li>
+            <li><a href="https://github.com/solomonNSI/istanmeow"><code>ETHGlobal Istanbul Hackathon, Nov 2023</code></a>: Network State Goods using Waku Award</li>
+            <li><a href="https://github.com/Banker-Smith"><code>ETHOnline Hackathon, Oct 2023</code></a>: Best Use of Warp Routes Award</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Quotes that are as relevant now as ever</h2>
+          <p class="quote-attribution">Tony Hoare:</p>
+          <blockquote>
+            <p>There are two ways of constructing a software design: One way is to make it so simple that there are obviously no deficiencies, and the other way is to make it so complicated that there are no obvious deficiencies. The first method is far more difficult.</p>
+          </blockquote>
+          <blockquote>
+            <p>The price of reliability is the pursuit of the utmost simplicity. It is a price which the very rich find most hard to pay.</p>
+          </blockquote>
+        </section>
+      </div>
+
+      <footer class="site-footer">
+        <div>© 2026 Solomon.</div>
+        <div class="footer-links">
+          <a href="https://x.com/Solomon_nsi" target="_blank" rel="noopener noreferrer">
+            <span class="sr-only">X</span>
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+            </svg>
+          </a>
+          <a href="https://github.com/solomonNSI" target="_blank" rel="noopener noreferrer">
+            <span class="sr-only">GitHub</span>
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+          </a>
+        </div>
+      </footer>
+    </main>
   </div>
-
-  <section style="text-align: center; margin-bottom: 40px;">
-    <ul class="centered-list">
-      <li><p><span class="bold-text">Who:</span> problem solver and builder</p></li>
-      <li><p><span class="bold-text">Interests:</span> Building stuff, philosophy, ethics</p></li>
-      <li><p><span class="bold-text">Ability 1:</span> (Most of the) Problem Solver</p></li>
-      <li><p><span class="bold-text">Ability 2:</span> (Most of the time) Critical Thinking Under Stress</p></li>
-      <li><p><span class="bold-text">Ability 3:</span> Great Sense of Design (& Humor)</p></li>
-    </ul>
-  </section>
-  <section>
-    <h2>Some Projects</h2>
-    <ul>
-      <li><a href="https://stablejack.xyz"><code>Stable Jack Exchange</code></a>: AI-powered trading terminal for crypto and US equities</li>
-      <li><a href="https://app.stablejack.xyz"><code>Stable Jack v2</code></a>: Yield, volatility, and points trading marketplace for any assets</li>
-      <li><a href="https://v1.stablejack.xyz"><code>Stable Jack v1</code></a>: Yield vs volatility for AVAX holders</li>
-      <li><a href="https://github.com/Banker-Smith"><code>Banker Smith</code></a>: An RWA protocol.
-      <li><a href="https://supervideos-app.vercel.app/"><code>Supervideos</code></a>: Fully edited and narrated video just with a prompt</li>
-      <li><a href="https://github.com/solomonNSI/istanmeow"><code>ZkHub</code></a>: Waku + NFTs = Gated Community. Public good project.
-      <li><a href="https://www.aurapalette.app"><code>AuraPalette</code></a>: AI-powered solution enhancing designer decision-making</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Some Hackathon Awards</h2>
-    <ul>
-      <li>Huawei Tech Arena 2025: 2nd place for Supercharging Graphics Performance</li>
-      <li><a href="https://projects.atrium.academy/Fixed-Leverage-Yield-Hook-1565f0444abe815e94a0c40b997471b2"><code>Uniswap Hookathon, Dec 2024</code></a>: Fixed/Leverage Yield Distribution V4 Hook</li>
-      <li><a href="https://github.com/solomonNSI/istanmeow"><code>ETHGlobal Istanbul Hackathon, Nov 2023</code></a>: Network State Goods using Waku Award</li>
-      <li><a href="https://github.com/Banker-Smith"><code>ETHOnline Hackathon, Oct 2023</code></a>: Best Use of Warp Routes Award</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Quotes that are as relevant now as ever</h2>
-    <p>Tony Hoare:</p>
-    <blockquote>
-      <p>There are two ways of constructing a software design: One way is to make it so simple that there are obviously no deficiencies, and the other way is to make it so complicated that there are no obvious deficiencies. The first method is far more difficult.</p>
-    </blockquote>
-    <blockquote>
-      <p>The price of reliability is the pursuit of the utmost simplicity. It is a price which the very rich find most hard to pay.</p>
-    </blockquote>
-  </section>
-  <section>
-    <h2>Writing</h2>
-    <ul>
-      <li><a href="blog/2026-11-10.html">10 Nov 2026</a> — I finally found a way to break from the social media addiction.</li>
-      <li><a href="blog/2026-11-08.html">8 Nov 2026</a> — Another challenge that I saw online, saying no to listening to music.</li>
-      <li><a href="blog/2026-10-17.html">17 Oct 2026</a> — Until the last two months, I would never even consider a monorepo.</li>
-    </ul>
-  </section>
 </body>
 </html>

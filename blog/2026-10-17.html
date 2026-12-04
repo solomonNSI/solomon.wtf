@@ -4,34 +4,69 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Until the last two months, I would never even consider a monorepo.">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="../favicon.ico" type="image/x-icon">
   <title>trying a monorepo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div id="preamble">
-    <h1 class="title"><a href="../">Solomon</a></h1>
-    <h2 class="subtitle" style="margin-bottom: 35px;">17 Oct 2026</h2>
-  </div>
+  <div class="site">
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="brand-mark" href="/" aria-label="Home">S</a>
+        <h1 class="site-title site-title-mobile"><a href="/">Solomon</a></h1>
+        <nav class="nav" aria-label="Primary">
+          <a href="/"><span class="nav-dot" aria-hidden="true"></span>About</a>
+          <a href="/blog/" aria-current="page"><span class="nav-dot" aria-hidden="true"></span>Writing</a>
+        </nav>
+      </div>
+    </aside>
 
-  <article>
-    <h2>Until the last two months, I would never even consider a monorepo.</h2>
-    <p>"Separation of Concerns" is a lesson taught by my seniors and I stood by it until now.</p>
-    <p>With the state of AI now, for some projects, I believe it is time to try a monorepo. We are a team of 8 developers, we have frontend, backend, full stack, data engineers etc. All of them (or at least, most of them) are coding with AI. I don't know if it is fortunate or unfortunate, that's just the way it is.</p>
-    <p>For me as a CTO I had to make a decision.</p>
-    <p>The problem or the bug for me was across all the code there was no consistency of clean code, patterns, best practices, and because of so many PR's keeping the status high was very tough.</p>
-    <p>I tried bun + turbo stack, and it is genuinely impressive. We are using Next.js and I heard Turborepo was acquired by Vercel so I bet they did some magic with caching and all sort of wizardry optimization. I did not have much time to decide between turbo and nx so I just went with turbo cause it is around Vercel, and so is Next.js.</p>
-    <p>While switching I also discovered sops + age, a simple easy to setup solution to share local secrets.</p>
-    <p>The scary thing for me for switching to monorepo was CI/CD and conflicts of code. The latter is not an issue so far, we have 20-30 PR's a day minimum and conflicts are easy to resolve. CI/CD was complex to setup at first but once you figure it out, as everything, it is straightforward.</p>
-    <p>Monorepo allowed me to put code rules, shared node modules, dependency management, and manage all the code from one place. It also made it easier to onboard new devs. When AI agents are writing code, they have more context, and (I hope) they are making less mistakes.</p>
-    <p>Videos that affected my choice are:</p>
-    <ul>
-      <li><a href="https://inv.nadeko.net/watch?v=9iU_IE6vnJ8">https://inv.nadeko.net/watch?v=9iU_IE6vnJ8</a></li>
-      <li><a href="https://inv.nadeko.net/watch?v=SOWx0vhoEGI">https://inv.nadeko.net/watch?v=SOWx0vhoEGI</a></li>
-      <li><a href="https://inv.nadeko.net/watch?v=GNj07Zv_G-Q">https://inv.nadeko.net/watch?v=GNj07Zv_G-Q</a></li>
-      <li><a href="https://inv.nadeko.net/watch?v=_uDvhXK4T3M">https://inv.nadeko.net/watch?v=_uDvhXK4T3M</a></li>
-    </ul>
-  </article>
+    <main class="main">
+      <h1 class="site-title site-title-desktop"><a href="/">Solomon</a></h1>
+      <p class="meta">17 Oct 2026</p>
+
+      <article class="content">
+        <h2>Until the last two months, I would never even consider a monorepo.</h2>
+        <p>"Separation of Concerns" is a lesson taught by my seniors and I stood by it until now.</p>
+        <p>With the state of AI now, for some projects, I believe it is time to try a monorepo. We are a team of 8 developers, we have frontend, backend, full stack, data engineers etc. All of them (or at least, most of them) are coding with AI. I don't know if it is fortunate or unfortunate, that's just the way it is.</p>
+        <p>For me as a CTO I had to make a decision.</p>
+        <p>The problem or the bug for me was across all the code there was no consistency of clean code, patterns, best practices, and because of so many PR's keeping the status high was very tough.</p>
+        <p>I tried bun + turbo stack, and it is genuinely impressive. We are using Next.js and I heard Turborepo was acquired by Vercel so I bet they did some magic with caching and all sort of wizardry optimization. I did not have much time to decide between turbo and nx so I just went with turbo cause it is around Vercel, and so is Next.js.</p>
+        <p>While switching I also discovered sops + age, a simple easy to setup solution to share local secrets.</p>
+        <p>The scary thing for me for switching to monorepo was CI/CD and conflicts of code. The latter is not an issue so far, we have 20-30 PR's a day minimum and conflicts are easy to resolve. CI/CD was complex to setup at first but once you figure it out, as everything, it is straightforward.</p>
+        <p>Monorepo allowed me to put code rules, shared node modules, dependency management, and manage all the code from one place. It also made it easier to onboard new devs. When AI agents are writing code, they have more context, and (I hope) they are making less mistakes.</p>
+        <p>Videos that affected my choice are:</p>
+        <ul>
+          <li><a href="https://inv.nadeko.net/watch?v=9iU_IE6vnJ8">https://inv.nadeko.net/watch?v=9iU_IE6vnJ8</a></li>
+          <li><a href="https://inv.nadeko.net/watch?v=SOWx0vhoEGI">https://inv.nadeko.net/watch?v=SOWx0vhoEGI</a></li>
+          <li><a href="https://inv.nadeko.net/watch?v=GNj07Zv_G-Q">https://inv.nadeko.net/watch?v=GNj07Zv_G-Q</a></li>
+          <li><a href="https://inv.nadeko.net/watch?v=_uDvhXK4T3M">https://inv.nadeko.net/watch?v=_uDvhXK4T3M</a></li>
+        </ul>
+      </article>
+
+      <footer class="site-footer">
+        <div>© 2026 Solomon.</div>
+        <div class="footer-links">
+          <a href="https://x.com/Solomon_nsi" target="_blank" rel="noopener noreferrer">
+            <span class="sr-only">X</span>
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+            </svg>
+          </a>
+          <a href="https://github.com/solomonNSI" target="_blank" rel="noopener noreferrer">
+            <span class="sr-only">GitHub</span>
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+          </a>
+        </div>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
